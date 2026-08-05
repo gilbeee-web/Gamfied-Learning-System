@@ -1,0 +1,73 @@
+**Grade 3 - Fractions**
+
+**Scene: Intro**
+
+* Hello, mga kaibigan! Ngayon, tayo ay sasabak sa isang Fraction Adventure!
+* Ang fractions ay tumutulong sa atin na ipakita ang parts ng isang whole. Kapag ang isang bagay ay hinati sa magkakapantay na piraso, maaari tayong gumamit ng fractions para ilarawan kung ilan ang meron tayo!
+
+---
+
+**Scene: fractionParts**
+
+* Basahin natin ang isang fraction! Ang fraction ay may dalawang numero.
+* Ang numero sa itaas — tinatawag na numerator. Ito ang nagsasabi kung ilang bahagi ang MERON tayo.
+* At ang numero sa ibaba — tinatawag na denominator. Ito ang nagsasabi kung ilang equal parts hinati ang whole.
+* Ngayon tingnan natin ang pizza na ito. Kung hiniwa ko ito sa 4 na magkakapantay na slices, ibig sabihin ang denominator ay 4.
+* Ngayon… kung kinuha ko ang 1 slice ng pizza, ilang slices ang natira?
+* Three! Iyan ang ating numerator—ang mga slices o bahagi na meron tayo.
+
+---
+
+**Scene: fractionExample**
+
+**Sub-scene: oneHalf**
+
+* Magsimula tayo sa madali—1/2!
+* Kapag hinati ko ang isang pizza sa 2 magkakapantay na bahagi, bawat bahagi ay one-half.
+* Kung kinuha ko ang 1 sa 2 piraso, iyon ay 1/2.
+
+**Sub-scene: oneFourth**
+
+* Ngayon subukan naman natin ang one-fourth o 1/4!
+* Kapag hinati natin ang cake sa 4 magkakapantay na piraso, bawat isa ay 1/4.
+* Mas maraming bahagi, mas maliliit ang piraso—kaya mas maliit ang fourths kaysa halves.
+
+**Sub-scene: oneWhole**
+
+* Minsan ang fraction ay katumbas ng isang buo.
+* Kapag pareho ang numerator at denominator, ibig sabihin kumpleto ang lahat ng bahagi.
+
+---
+
+**Scene: interactivity**
+
+**Sub-scene: intro**
+
+* Ang galing! Natutunan mo kung paano gumagana ang fractions. Ngayon, magpraktis tayo gamit ang bago mong number skills!
+
+**Sub-scene: oneHalfQuestion**
+
+* **question:** Kung ang pizza ay hiniwa sa 2 magkakapantay na slices, at kinain mo ang 1 slice, anong fraction ang kinain mo?
+* **correct:** Great job! Ang pagkain ng 1 sa 2 piraso ay 1/2!
+  **hints:**
+* Nice try! Tandaan, ang half ay kapag ang buo ay hinati sa 2 pantay na bahagi. Subukan uli!
+* Great effort! Isipin mo ang 1 slice mula sa 2 kabuuang slices! Hanapin natin ang sagot!
+* Nice attempt! Kanina sinabi natin, 1 bahagi mula sa 2 kabuuang bahagi—ano iyon? Tuloy lang!
+* Great persistence! Ang sagot ay 1/2, handa ka na para sa susunod na tanong!
+
+**Sub-scene: oneFourthQuestion**
+
+* **question:** Kung ang cake ay hinati sa 4 na magkakapantay na piraso, at kinuha mo ang 1 piraso, anong fraction ang meron ka?
+* **correct:** Yes! Ang pagkuha ng 1 mula sa 4 pantay na piraso ay 1/4!
+  **hints:**
+* Good try! Isipin mo ang bilang ng pantay na piraso ng cake. Subukan ulit!
+* Nice thinking! Ang 1 mula sa 4 ay one-fourth! Kaya mo ‘yan!
+* Great effort! Tandaan: kapag mas malaki ang denominator, mas maliit ang slice. Tuloy lang!
+* You're close! Ang 1 piraso mula sa 4 na kabuuan ay 1/4. Kaya mo iyan sa susunod!
+
+---
+
+**Scene: assessment**
+
+* Ang galing! Isa ka nang fraction expert. Ngayon, tingnan natin kung kaya mong gamitin ang mga natutunan mo. Handa ka bang ipakita ang iyong galing? Alam kong kaya mo yan!
+

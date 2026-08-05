@@ -1,0 +1,13 @@
+/node_modules
+/vendor
+/.git
+/.idea
+.env
+.env.local
+.env.production
+.env.testing
+.env.docker
+storage/logs
+storage/framework/cache
+storage/framework/sessions
+storage/framework/views
